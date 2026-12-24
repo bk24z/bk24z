@@ -31,11 +31,11 @@ Raspberry Pi and other hardware - I have used these in some of the projects I ha
 ```txt
 Total Time: 2 hrs 4 mins
 
-Python       59 mins               >>>>>>>>>>>>-------------   48.25 %
-Astro        40 mins               >>>>>>>>-----------------   32.54 %
+Python       59 mins               >>>>>>>>>>>>-------------   48.24 %
+Astro        40 mins               >>>>>>>>-----------------   32.47 %
 Markdown     7 mins                >------------------------   05.94 %
-YAML         5 mins                >------------------------   04.32 %
-JavaScript   5 mins                >------------------------   04.21 %
+YAML         5 mins                >------------------------   04.40 %
+JavaScript   5 mins                >------------------------   04.20 %
 ```
 
 <!--END_SECTION:waka-->
