@@ -29,13 +29,13 @@ Raspberry Pi and other hardware - I have used these in some of the projects I ha
 <!--START_SECTION:waka-->
 
 ```txt
-Total Time: 1 hr 19 mins
+Total Time: 57 mins
 
-Astro        40 mins               >>>>>>>>>>>>>------------   50.38 %
-Python       22 mins               >>>>>>>------------------   27.57 %
-YAML         5 mins                >>-----------------------   06.82 %
-JavaScript   5 mins                >>-----------------------   06.52 %
-Git Config   3 mins                >------------------------   03.94 %
+Astro        40 mins               >>>>>>>>>>>>>>>>>--------   69.56 %
+YAML         5 mins                >>-----------------------   09.42 %
+JavaScript   5 mins                >>-----------------------   09.01 %
+Git Config   3 mins                >------------------------   05.44 %
+HTML         2 mins                >------------------------   03.85 %
 ```
 
 <!--END_SECTION:waka-->
